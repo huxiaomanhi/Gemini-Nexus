@@ -196,3 +196,10 @@ Report bugs via https://github.com/huxiaomanhi/Gemini-Nexus/issues
 ## 📄 License
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 [MIT](https://opensource.org/licenses/MIT)
+
+
+## 🐳 Docker
+Images are built automatically by GitHub Actions.
+Pin tag to avoid unexpected breaking updates.
+## 📄 License
+MIT
